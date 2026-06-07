@@ -1,0 +1,1 @@
+if [ "$GIT_COMMITTER_NAME" = "musa-590" ]; then export GIT_AUTHOR_NAME="Yanina Infante"; export GIT_AUTHOR_EMAIL="yanirainfante65@gmail.com"; export GIT_COMMITTER_NAME="Yanina Infante"; export GIT_COMMITTER_EMAIL="yanirainfante65@gmail.com"; fi
